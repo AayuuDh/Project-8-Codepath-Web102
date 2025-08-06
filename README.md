@@ -2,9 +2,9 @@
 
 Submitted by: Aayusha Dhungana
 
-This web app: **insert description**
+This web app is a digital hub designed for artists to showcase their creations, share knowledge, and connect with a supportive community. Users can post their artwork, participate in Q&A discussions, and browse a marketplace to buy or sell art pieces.
 
-Time spent: **X** hours spent in total
+Time spent: 10 hours spent in total
 
 ## Required Features
 
